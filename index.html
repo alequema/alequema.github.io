@@ -218,6 +218,35 @@
       letter-spacing: .2em;
       text-transform: uppercase;
     }
+
+    .community-badges {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: clamp(24px, 5vw, 58px);
+      margin: 34px auto 0;
+      padding-top: 22px;
+      border-top: 1px solid rgba(232,224,208,.08);
+    }
+    .community-badges a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      opacity: .82;
+      transition: opacity .3s ease, transform .3s ease;
+    }
+    .community-badges a:hover {
+      opacity: 1;
+      transform: translateY(-3px);
+    }
+    .community-badges img {
+      display: block;
+      width: clamp(125px, 17vw, 190px);
+      max-height: 105px;
+      height: auto;
+      object-fit: contain;
+    }
     .bottom-note {
       position: absolute;
       bottom: 24px;
@@ -294,6 +323,19 @@
         </a>
       </div>
       <p class="microcopy">Mother Ceres · Children of the Revolution</p>
+
+      <div class="community-badges" aria-label="Reconhecimento da comunidade no Seavien">
+        <a href="https://www.seavien.com/series/mother-ceres-children-of-the-revolution-volume-1-0L79g08JMJN9"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Ver Mother Ceres no Seavien — mais de 450 seguidores">
+          <img src="selo450_600.png" alt="Mais de 450 seguidores no Seavien">
+        </a>
+        <a href="https://www.seavien.com/series/mother-ceres-children-of-the-revolution-volume-1-0L79g08JMJN9"
+           target="_blank" rel="noopener noreferrer"
+           aria-label="Ver Mother Ceres no Seavien — mais de 2.000 comentários">
+          <img src="selo2000_600.png" alt="Mais de 2.000 comentários no Seavien">
+        </a>
+      </div>
     </section>
 
     <div class="bottom-note">Sobrevivência <span>◆</span> Controle <span>◆</span> Liberdade</div>
