@@ -173,7 +173,7 @@
             rgba(0,0,0,0.6) 55%,
             rgba(0,0,0,0.95) 100%
         );
-        z-eng: 2;
+        z-index: 2;
     }
 
     @keyframes slowZoom {
@@ -189,7 +189,7 @@
         width: 100%;
         height: 100%;
         pointer-events: none;
-        z-eng: 50;
+        z-index: 50;
         opacity: 0.03;
         background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
     }
@@ -284,7 +284,7 @@
         opacity: 0.35 !important;
         transform: scale(1.1);
         transition: transform 8s ease, opacity 1s ease;
-        z-eng: 0;
+        z-index: 0;
     }
 
     .section-bg-animated:hover::before {
@@ -294,7 +294,7 @@
 
     .section-bg-animated > * {
         position: relative;
-        z-eng: 1;
+        z-index: 1;
     }
 
     /* Parallax suave via JS */
@@ -313,7 +313,7 @@
         rgba(5,5,5,0.10) 50%,
         rgba(5,5,5,0.25) 100%
     );
-    z-eng: 0;
+    z-index: 0;
     pointer-events: none;
 }
 
@@ -783,67 +783,91 @@
         <div class="max-w-6xl mx-auto">
             <div class="grid md:grid-cols-2 gap-16 items-center">
                 <div class="reveal-on-scroll opacity-0 translate-y-8 transition-all duration-1000">
-                    <h2 class="font-cinzel text-4xl md:text-5xl font-bold mb-6 tracking-wider">COMING SOON</h2>
+                    <h2 class="font-cinzel text-4xl md:text-5xl font-bold mb-6 tracking-wider">DARK</h2>
                     <div class="h-px w-24 bg-white/30 mb-8"></div>
-                    <!-- <p class="text-gray-300 leading-relaxed mb-6 text-lg drop-shadow-lg">
-                        O mundo que está constantemente em guerra; a paz é apenas um acidente.
-                        A paz é uma ilusão doce, mas superficial diante da sobrevivência.
+                    
+<p class="text-gray-300 leading-relaxed mb-6 text-lg drop-shadow-lg">
+                        Dark may be the freest of Mother Ceres's children.
                     </p>
                     <p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">
-    Mãe Ceres é a personagem central — e ao mesmo tempo a própria força que sustenta e domina todo o mundo de Ceres.
-</p>
+   And that is rather ironic, considering that he lives in a society where freedom is considered the enemy.</p>
 
-<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">
-    Ela não é apresentada apenas como uma governante. Ela é a Mãe de uma civilização inteira. Uma figura humana, mortal, mas que construiu um sistema capaz de sobreviver além dela.
-</p>
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">He has no desire to bring down Mother. He has no intention of escaping to Arcadia, questioning the system, or discovering what lies beyond the mountains. Not because he is incapable of understanding the world, but because he understands perfectly well what interests him.</p>
 
-<p class="text-gray-300 leading-relaxed mb-6 text-lg drop-shadow-lg">
-                        Quem é Mãe Ceres?
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">In Ceres, Dark found three things he considers essential: order, discipline, and predictability.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Mother Ceres does not lie to him.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">She does not promise love, redemption, or some fabricated happiness. She offers a structure, establishes the rules, and honors the agreements. Dark understands this better than many of his siblings.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">His cold psychopathy does not prevent him from feeling pleasure, curiosity, fascination, or appreciating the beauty of the world. He observes life with a peculiar kind of detachment. Cruelty does not frighten him. The suffering of others does not provoke the same responses in him that it would in other people.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">But the world interests him.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Very much.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Dark can spend hours watching a train cross the fields, appreciating the wind, the mountains, the speed, and the indifference of things. He does not need to love people to appreciate the spectacle they take part in.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Mother Ceres understood this.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Where other societies would see a dangerous individual, she found a perfectly useful tool. She does not try to turn Dark into someone else. She makes use of his traits, channels his impulses, and finds a purpose for the most inconvenient things about him.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Even his psychopathy has its uses.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Dark knows he is being used. He knows his existence is part of a much larger plan. And he is not particularly bothered by it.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">There is something he desires above almost everything else. Something Mother Ceres has set aside for him in the distant future.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">He knows he will have it.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">As long as he does absolutely nothing beyond what he was programmed to do.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">And he accepts the terms.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">This is not submission born of naivety. It is a calculated choice. Dark knows the limits of his own freedom and sees no advantage in crossing them.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Mother, for her part, knows she can count on him. When she needs him, Dark will be there. And he knows that, when the time comes, she will protect him, no matter the cost.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">It is a curious relationship between two creatures who do not need to fake feelings in order to establish trust.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">And then there is Theo.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Theo is probably Dark's most constant source of amusement.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">The two are alike. Both possess violent instincts, pride, leadership abilities, and an unhealthy appetite for confrontation. But Theo insists on dressing up what he is in a layer of civility.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Dark does not.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">He makes a point of tormenting Theo because of it.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">He calls his attitude an act, provokes his leadership, mocks his politeness, and constantly tries to make him lose control. To Dark, Theo is an animal that has learned to wear a tie but is still an animal.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">And perhaps that is precisely why the two despise each other so much.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Dark recognizes Theo.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Theo recognizes Dark.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Neither can stand what the other represents, because each sees a part of himself reflected in that image.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Dark does not necessarily want to destroy Theo. He wants to see him without his masks. He wants to find out how far that civility goes before instinct takes over.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">And in the meantime, he keeps smiling.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Because, to Dark, life in Ceres has one extraordinary advantage: everything has a purpose, everyone has a place, and even monsters can be useful.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">Mother does not need to make him human.</p>
+
+<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">She only needs to make sure he remains hers.</p>
+
+
+
+
                     </p>
-
-<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">
-    Mãe Ceres nasceu da compreensão de uma ideia fundamental: o ser humano não deseja realmente a liberdade quando a sobrevivência está em risco.
-Para ela, a liberdade é uma inimiga porque traz incerteza, fome, desigualdade, abandono e guerra. Em troca, ela oferece aquilo que considera mais importante: sobrevivência.
-</p>
-
-<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">
-    Ela alimenta.
-Ela educa.
-Ela protege.
-</p>
-
-<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">
-    Esse é o grande paradoxo da personagem: Mãe Ceres não abandona seus filhos, mas também não permite que eles deixem de ser seus.
-</p>
-
-<p class="text-gray-300 leading-relaxed mb-6 text-lg drop-shadow-lg">
-                        A Mãe que cumpre — mas cobra tudo
-                    </p>
-
-<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">
-    Diferente de líderes que apenas prometem, Ceres construiu uma sociedade onde existem alimento, moradia, educação, saúde, trabalho e dignidade na velhice.
-
-Mas existe um preço:
-
-a liberdade individual.
-</p>
-
-<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">
-    Em Ceres, ninguém deveria passar fome. Nem mesmo os animais. A sobrevivência se torna uma garantia do Estado — e, consequentemente, uma ferramenta absoluta de controle.
-</p>
-
-<p class="text-gray-300 leading-relaxed mb-8 drop-shadow-lg">
-    Mãe Ceres é a sobrevivência transformada em sistema: a mãe que dá tudo aos seus filhos, exceto a liberdade de deixarem de ser seus.
-
-E o mantra que resume completamente a personagem é:
-
-Mãe Ceres, que nos alimenta, que nos educa e nos devora.
-</p>
-                    </p>-->
 <a href="#video"
    onclick="irParaVideo(event)"
    class="inline-flex items-center text-sm tracking-[0.2em] uppercase text-white hover:text-gray-300 transition-colors group">
-   Mother Ceres Manifesto Video
+    Video - AMÓS — THE MAN OF LEAD
     <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
     </svg>
@@ -889,62 +913,50 @@ Mãe Ceres, que nos alimenta, que nos educa e nos devora.
              class="flex transition-transform duration-700 ease-in-out">
 
             <div class="min-w-full">
-                <img src="./fundo1.png"
+                <img src="./dark/001.png"
                      alt="Concept 1"
                      class="w-full aspect-[16/9] object-cover">
             </div>
 
             <div class="min-w-full">
-                <img src="./5a.png"
+                <img src="./dark/002.png"
                      alt="Concept 2"
                      class="w-full aspect-[16/9] object-cover">
             </div>
 
             <div class="min-w-full">
-                <img src="./fundo2.jpg"
+                <img src="./dark/003.png"
                      alt="Concept 3"
                      class="w-full aspect-[16/9] object-cover">
             </div>
 
             <div class="min-w-full">
-                <img src="./1a.png"
+                <img src="./dark/004.png"
                      alt="Concept 4"
                      class="w-full aspect-[16/9] object-cover">
             </div>
 
             <div class="min-w-full">
-                <img src="./3a.png"
+                <img src="./dark/005.png"
                      alt="Concept 5"
                      class="w-full aspect-[16/9] object-cover">
             </div>
 
             <div class="min-w-full">
-                <img src="./4a.png"
+                <img src="./dark/006.png"
                      alt="Concept 6"
                      class="w-full aspect-[16/9] object-cover">
             </div>
 
             <div class="min-w-full">
-                <img src="./2a.png"
+                <img src="./dark/007.png"
                      alt="Concept 7"
                      class="w-full aspect-[16/9] object-cover">
             </div>
 
             <div class="min-w-full">
-                <img src="./3a.png"
-                     alt="Concept 8"
-                     class="w-full aspect-[16/9] object-cover">
-            </div>
-
-            <div class="min-w-full">
-                <img src="./fundo4.png"
-                     alt="Concept 9"
-                     class="w-full aspect-[16/9] object-cover">
-            </div>
-
-            <div class="min-w-full">
-                <img src="./mae.png"
-                     alt="Concept 10"
+                <img src="./dark/008.png"
+                     alt="Concept 7"
                      class="w-full aspect-[16/9] object-cover">
             </div>
 
@@ -1015,7 +1027,7 @@ Mãe Ceres, que nos alimenta, que nos educa e nos devora.
 
             <!-- Thumbnail -->
             <img
-                src="https://vumbnail.com/1182199047.jpg"
+                src="https://vumbnail.com/1257436331.jpg"
                 class="thumb w-full h-full object-cover opacity-70"
             >
 
@@ -1028,7 +1040,7 @@ Mãe Ceres, que nos alimenta, que nos educa e nos devora.
 
             <!-- Vimeo -->
             <iframe id="player-iframe"
-            src="https://player.vimeo.com/video/1182199047?title=0&byline=0&portrait=0"
+            src="https://player.vimeo.com/video/1257436331?title=0&byline=0&portrait=0"
             class="iframe absolute inset-0 w-full h-full hidden"
             frameborder="0"
             allow="autoplay; fullscreen; picture-in-picture"
@@ -1043,24 +1055,6 @@ Mãe Ceres, que nos alimenta, que nos educa e nos devora.
         </div>
     </div>
     <div class="mt-8 grid grid-cols-2 md:grid-cols-5 gap-4 text-center">
-
-    <button onclick="trocarVideo('1186613395', this)" class="video-btn">Manifesto</button>
-    <button onclick="trocarVideo('1182199047', this)" class="video-btn active">Trailer 1</button>
-    <button onclick="trocarVideo('1186612733', this)" class="video-btn">Trailer 2</button>
-    <button onclick="trocarVideo('1188426520', this)" class="video-btn">Reel 1</button>
-    <button onclick="trocarVideo('1188642790', this)" class="video-btn">Reel 2</button>
-    <button onclick="trocarVideo('1194960528', this)" class="video-btn">Reel 3</button>
-    <button onclick="trocarVideo('1196710620', this)" class="video-btn">The Pale Blue Dot</button>
-    <button onclick="trocarVideo('1202087137', this)" class="video-btn">Major Tomas — The Lead Astronaut</button>
-    <button onclick="trocarVideo('1198197091', this)" class="video-btn">The Girl Ceres</button>
-    <button onclick="trocarVideo('1199817503', this)" class="video-btn">Theo — Son of Lead</button>
-    <button onclick="trocarVideo('1200769434', this)" class="video-btn">PIETÀ — The City of Mothers</button>
-    <button onclick="trocarVideo('1201472788', this)" class="video-btn">AMOS — THE MAN OF LEAD</button>
-    <button onclick="trocarVideo('1202081659', this)" class="video-btn">YSA — THE WOMAN OF LEAD</button>
-    <button onclick="trocarVideo('1203279303', this)" class="video-btn">Daime and Ana – The Lead Champions</button>
-    <button onclick="trocarVideo('1204503890', this)" class="video-btn">Cora – The Miracle of Lead</button>
-    <button onclick="trocarVideo('1220052144', this)" class="video-btn">Dru – The Perfume of Lead</button>
-    <button onclick="trocarVideo('1222379099', this)" class="video-btn">Tycho – Innocence of Lead</button>
 
     </div>
 </section>
@@ -1397,7 +1391,7 @@ function irParaVideo(event) {
 
     // 2. trocar vídeo (leve delay pra garantir que a seção já apareceu)
     setTimeout(() => {
-        trocarVideo('1222379099');
+        trocarVideo('1201472788');
 
         // 3. opcional: marcar botão ativo
         document.querySelectorAll(".video-btn").forEach(btn => {
